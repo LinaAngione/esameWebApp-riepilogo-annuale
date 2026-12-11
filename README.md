@@ -104,10 +104,3 @@
 ![Visualizzazione Slideshow](./img/ScreenshotSlideshow.jpeg)
 
 ![Pagina di Creazione](./img/ScreenshotCreazione.jpeg)
-
-## Users Credentials
-
-- `alice@test.com`, `password`
-- `bob@test.com`, `password`
-- `carol@test.com`, `password`
-- `admin@test.com`, `admin`
